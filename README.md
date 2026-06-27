@@ -26,13 +26,13 @@ Or let's [play it in your browser right now](https://0xC0DE6502.github.io/electr
 ## Controls
 
 ```
-ZX:/     - Move
-RETURN   - Jump
-SPACE    - Take/Drop/Use
+ZX:/ or CVKM - Move
+RETURN or L  - Jump
+SPACE        - Take/Drop/Use
 
-ESC      - Drain energy
-COPY/DEL - Pause/Unpause
-S/Q      - Sound/Quiet
+ESC          - Drain energy
+COPY/DEL     - Pause/Unpause
+S/Q          - Sound/Quiet
 ```
 
 ![Citadel 2 - Screenshot2](https://github.com/0xC0DE6502/citadel2/blob/main/res/screenshot2.png?raw=true)
